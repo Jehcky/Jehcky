@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Jehcky :zany_face:, I'm a Software Developer/IT Analyst eager to learn and share knowledge. 
-- 👀 I’m interested in Bioinformatics, Artificial Intelligence & Cybersecurity
-- 🌱 I’m currently studying Python (Advanced concepts && Design Patterns), Django, Docker, Kubernetes. Exploring React and Next.js.
+- 👀 I’m interested in Bioinformatics, Artificial Intelligence, Cybersecurity & Quantum Computing
+- 🌱 I’m currently studying Software Architecture
 - 💞️ I love my family & pets
 
 <!---
