@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Jehcky :zany_face:, I'm a Software Developer/IT Analyst eager to learn and share knowledge. 
+- 👋 Hi, I’m Jehcky :zany_face:, I'm a Systems Analyst/Software Developer eager to learn and share knowledge. 
 - 👀 I’m interested in Bioinformatics, Artificial Intelligence, Cybersecurity & Quantum Computing
 - 🌱 I’m currently studying Software Architecture
 - 💞️ I love my family & pets
